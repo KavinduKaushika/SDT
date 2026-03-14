@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    height:100vh;
+    display:flex;
+}
+
+/* LEFT SIDE */
+.left{
+    width:50%;
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    flex-direction:column;
+    text-align:center;
+}
+
+.left h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.left p{
+    width:70%;
+    opacity:0.9;
+}
+
+/* RIGHT SIDE */
+.right{
+    width:50%;
+    background:#0f172a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* LOGIN CARD */
+.login-card{
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.1);
+    padding:40px;
+    border-radius:16px;
+    width:320px;
+    color:white;
+}
+
+.login-card h2{
+    margin-bottom:20px;
+}
+
+/* INPUT */
+input{
+    width:100%;
+    padding:12px;
+    margin:15px 0;
+    border:none;
+    border-radius:8px;
+    background:#1e293b;
+    color:white;
+}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    color:#0f172a;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0ea5e9;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="left">
+    <h1>Hello There</h1>
+    <p>
+        A simple greeting system. Enter your name and let the backend
+        do its mysterious server magic.
+    </p>
+</div>
+
+<div class="right">
+
+    <div class="login-card">
+        <h2>Enter Your Name</h2>
+
+        <form action="/api/name" method="POST">
+            <input type="text" name="name" placeholder="Your name" required>
+            <button type="submit">Get Greeting</button>
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
